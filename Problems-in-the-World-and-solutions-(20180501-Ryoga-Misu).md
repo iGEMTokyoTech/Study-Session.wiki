@@ -82,3 +82,20 @@
   - Could the widespread use of gene therapy make society less accepting of people who are different?
 
   - Should people be allowed to use gene therapy to enhance basic human traits such as height, intelligence, or athletic ability?
+
+### [2017 Was the Year of Gene-Therapy Breakthroughs](https://www.technologyreview.com/s/609643/2017-was-the-year-of-gene-therapy-breakthroughs/)
+
+- Sickle-cell cure
+  - In March, researchers announced that a teenage boy in France had been cured of sickle-cell disease after receiving an experimental gene therapy developed by Bluebird Bio. Caused by a single genetic mutation, sickle-cell is an inherited blood disorder that affects 100,000 people in the U.S. and millions around the world. Scientists removed stem cells from the boy’s bone marrow and modified them in the lab by introducing copies of a gene to prevent his red blood cells from becoming “sickled.” When the treated cells were infused back into his body, they began to make normal blood cells. More than two years after treatment, the patient has enough normal red blood cells to evade any side effects of the disorder.
+
+- Cancer killers 
+  - This year the FDA approved two pioneering treatments, Kymriah and Yescarta, that use a patient’s own immune cells to fight rare types of cancer. Called CAR-T therapies, these “living drugs” are made by extracting T cells from patients and genetically engineering them to go after and destroy cancer cells. The cells are then infused back into the body. So far, these therapies are being tested only in a handful of lethal cancers as a last resort when more traditional treatments, like chemotherapy, don’t work. Kymriah treats a bone marrow cancer that affects children and young adults, and Yescarta treats a type of lymphoma. Some patients have had remarkable recoveries and remain in remission months or years later.
+
+- Building new skin 
+  - When a bacterial infection threatened his life, a boy with a devastating connective tissue disorder called epidermolysis bullosa got new skin created with gene therapy. To make it, scientists extracted cells from a part of the child’s body that wasn’t blistered. They isolated skin stem cells and added copies of a healthy version of the gene. They let these cells grow into small sheets and, in a series of three surgeries, transplanted them onto the patient’s body at a hospital in Germany. Researchers announced the groundbreaking skin graft in November.
+
+- Restoring sight 
+  - In December, the FDA approved the first gene therapy for an inherited disease. The treatment, called Luxturna, aims to correct a mutation responsible for a range of retinal diseases that make people gradually go blind. In human tests, the treatment has restored vision for more than two dozen patients who were losing their sight. It isn’t an outright cure because it doesn’t give patients normal vision, and it’s unknown yet how long the benefits last. The company that makes the therapy, Spark Therapeutics, said it won’t be announcing its price until January. Some analysts have predicted it could cost $1 million or more.
+
+- Hope for hemophilia 
+  - BioMarin is one company working on a gene therapy that replaces the faulty gene involved in the most common type of hemophilia, effectively curing the disorder. In December, the company published early clinical trial results showing that nine patients who received its therapy saw substantial increases in the blood-clotting proteins absent in hemophilia. A year and a half after treatment, patients have had fewer bleeding issues and have been able to cut back on infusions of clotting factor. Meanwhile, a handful of patients with hemophilia B, a rarer form of the disease, are already experiencing amazing cures after one-time treatments. 
