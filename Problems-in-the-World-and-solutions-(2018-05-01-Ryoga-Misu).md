@@ -55,7 +55,7 @@
 ### Food security, malnutrition and conflicts
 ### Solutions
 - [Genetics of obesity - Wikipedia](https://en.wikipedia.org/wiki/Genetics_of_obesity) 
-[肥満の原因　腸内に住む「デブ菌」細胞が影響との研究報告│NEWSポストセブン](http://www.news-postseven.com/archives/20150224_305454.html)
+- [肥満の原因　腸内に住む「デブ菌」細胞が影響との研究報告│NEWSポストセブン](http://www.news-postseven.com/archives/20150224_305454.html)
 - enhance gene editing security
 
 # Therapeutics
