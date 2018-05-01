@@ -99,3 +99,5 @@
 
 - Hope for hemophilia 
   - BioMarin is one company working on a gene therapy that replaces the faulty gene involved in the most common type of hemophilia, effectively curing the disorder. In December, the company published early clinical trial results showing that nine patients who received its therapy saw substantial increases in the blood-clotting proteins absent in hemophilia. A year and a half after treatment, patients have had fewer bleeding issues and have been able to cut back on infusions of clotting factor. Meanwhile, a handful of patients with hemophilia B, a rarer form of the disease, are already experiencing amazing cures after one-time treatments. 
+
+### [Everything You Need to Know About Gene Therapy’s Most Promising Year](https://www.technologyreview.com/s/603206/everything-you-need-to-know-about-gene-therapys-most-promising-year/)
